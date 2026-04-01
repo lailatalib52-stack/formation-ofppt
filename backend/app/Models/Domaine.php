@@ -1,0 +1,9 @@
+<?php
+namespace App\Models;
+use Illuminate\Database\Eloquent\Model;
+
+class Domaine extends Model
+{
+    protected $fillable = ['nom_domaine','status'];
+    public function themes() { return $this->hasMany(Theme::class, 'domaines_id'); }
+}

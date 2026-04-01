@@ -1,0 +1,77 @@
+
+   ReflectionException 
+
+  Class "App\Http\Controllers\Api\NotificationController" does not exist
+
+  at vendor\laravel\framework\src\Illuminate\Foundation\Console\RouteListCommand.php:225
+    221Ôûò             if ($this->isFrameworkController($route)) {
+    222Ôûò                 return false;
+    223Ôûò             }
+    224Ôûò 
+  Ô×£ 225Ôûò             $path = (new ReflectionClass($route->getControllerClass()))
+    226Ôûò                                 ->getFileName();
+    227Ôûò         } else {
+    228Ôûò             return false;
+    229Ôûò         }
+
+  1   vendor\laravel\framework\src\Illuminate\Foundation\Console\RouteListCommand.php:225
+      ReflectionClass::__construct("App\Http\Controllers\Api\NotificationController")
+
+  2   vendor\laravel\framework\src\Illuminate\Foundation\Console\RouteListCommand.php:147
+      Illuminate\Foundation\Console\RouteListCommand::isVendorRoute(Object(Illuminate\Routing\Route))
+
+  3   vendor\laravel\framework\src\Illuminate\Foundation\Console\RouteListCommand.php:116
+      Illuminate\Foundation\Console\RouteListCommand::getRouteInformation(Object(Illuminate\Routing\Route))
+
+  4   [internal]:0
+      Illuminate\Foundation\Console\RouteListCommand::Illuminate\Foundation\Console\{closure}(Object(Illuminate\Routing\Route))
+  5   vendor\laravel\framework\src\Illuminate\Collections\Arr.php:600
+
+  6   vendor\laravel\framework\src\Illuminate\Collections\Collection.php:778
+      Illuminate\Support\Arr::map(Object(Closure))
+
+  7   vendor\laravel\framework\src\Illuminate\Foundation\Console\RouteListCommand.php:115
+      Illuminate\Support\Collection::map(Object(Closure))
+
+  8   vendor\laravel\framework\src\Illuminate\Foundation\Console\RouteListCommand.php:101
+      Illuminate\Foundation\Console\RouteListCommand::getRoutes()
+
+  9   vendor\laravel\framework\src\Illuminate\Container\BoundMethod.php:36
+      Illuminate\Foundation\Console\RouteListCommand::handle()
+
+  10  vendor\laravel\framework\src\Illuminate\Container\Util.php:41
+      Illuminate\Container\BoundMethod::Illuminate\Container\{closure}()
+
+  11  vendor\laravel\framework\src\Illuminate\Container\BoundMethod.php:93
+      Illuminate\Container\Util::unwrapIfClosure(Object(Closure))
+
+  12  vendor\laravel\framework\src\Illuminate\Container\BoundMethod.php:35
+      Illuminate\Container\BoundMethod::callBoundMethod(Object(Illuminate\Foundation\Application), Object(Closure))
+
+  13  vendor\laravel\framework\src\Illuminate\Container\Container.php:662
+      Illuminate\Container\BoundMethod::call(Object(Illuminate\Foundation\Application), [])
+
+  14  vendor\laravel\framework\src\Illuminate\Console\Command.php:211
+      Illuminate\Container\Container::call()
+
+  15  vendor\symfony\console\Command\Command.php:326
+      Illuminate\Console\Command::execute(Object(Symfony\Component\Console\Input\ArgvInput), Object(Illuminate\Console\OutputStyle))
+
+  16  vendor\laravel\framework\src\Illuminate\Console\Command.php:180
+      Symfony\Component\Console\Command\Command::run(Object(Symfony\Component\Console\Input\ArgvInput), Object(Illuminate\Console\OutputStyle))
+
+  17  vendor\symfony\console\Application.php:1121
+      Illuminate\Console\Command::run(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+
+  18  vendor\symfony\console\Application.php:324
+      Symfony\Component\Console\Application::doRunCommand(Object(Illuminate\Foundation\Console\RouteListCommand), Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+
+  19  vendor\symfony\console\Application.php:175
+      Symfony\Component\Console\Application::doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+
+  20  vendor\laravel\framework\src\Illuminate\Foundation\Console\Kernel.php:201
+      Symfony\Component\Console\Application::run(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+
+  21  artisan:12
+      Illuminate\Foundation\Console\Kernel::handle(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+
